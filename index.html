@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PII Privacy Filter</title>
+  <meta name="description" content="Privacy policy for PII Privacy Filter, an on-device macOS app." />
+  <style>
+    :root { color-scheme: light dark; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: #1d1d1f;
+      background: #fff;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background: #1d1d1f; }
+      a { color: #2997ff; }
+      hr { border-color: #333; }
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.01em; }
+    h2 { font-size: 20px; margin: 32px 0 8px; letter-spacing: -0.01em; }
+    p, li { margin: 8px 0; }
+    ul { padding-left: 20px; }
+    .meta { color: #6e6e73; font-size: 14px; margin-bottom: 24px; }
+    hr { border: 0; border-top: 1px solid #e5e5e7; margin: 32px 0; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">PII Privacy Filter &middot; Last updated: 11 May 2026</p>
+
+  <h2>Summary</h2>
+  <p>PII Privacy Filter does not collect, transmit, store, or share any personal data. All processing happens locally on your Mac.</p>
+
+  <h2>What the app does</h2>
+  <p>PII Privacy Filter is a macOS application that detects and de-identifies personal data in text and documents you provide. Detection is performed by an AI model that runs entirely on your device using Apple MLX. Your text, files, and results never leave your Mac.</p>
+
+  <h2>Data we collect</h2>
+  <p>None. We do not operate any server, account system, analytics pipeline, or telemetry. The app has no login, no tracking, and no in-app advertising.</p>
+
+  <h2>Data you process</h2>
+  <p>Any text you paste or documents you load are processed locally and held only in memory while the app is running. Results are written to disk only when you explicitly save a file using the Save or Save As commands, and those files are placed in a location you choose.</p>
+
+  <h2>Network activity</h2>
+  <p>The app makes network requests only in these cases:</p>
+  <ul>
+    <li><strong>First launch.</strong> The AI model (approximately 1.4 GB) is downloaded from the Hugging Face Hub and cached locally. This is a one-time download. After the model is cached the app works fully offline.</li>
+    <li><strong>Optional model switch.</strong> If you choose a different model variant in settings, that variant is downloaded the same way and cached.</li>
+  </ul>
+  <p>No content you paste or open in the app is ever transmitted over the network.</p>
+
+  <h2>Third-party services</h2>
+  <p>Hugging Face Hub is used solely to fetch the AI model on first launch. Their privacy policy is available at <a href="https://huggingface.co/privacy">huggingface.co/privacy</a>. No personal data of yours is sent to them; only a standard model download request is made.</p>
+
+  <h2>Permissions</h2>
+  <p>The app requests the standard macOS permissions needed to read and write the documents you explicitly open or save. It does not access your contacts, photos, microphone, camera, location, or any system data.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and does not knowingly collect information from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published at the same URL with a new date above.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent via the repository at <a href="https://github.com/dkleptsov/pii_filter_mac_privacy">github.com/dkleptsov/pii_filter_mac_privacy</a>.</p>
+
+  <hr />
+  <p class="meta">&copy; 2026 OpenMed. Released under the Apache License 2.0.</p>
+</body>
+</html>
